@@ -191,7 +191,6 @@ class Duck extends BaseParticipant implements Runnable, Swimmable, Flyable {
     }
 }
 
-@FunctionalInterface
 interface StageAction {
     void execute();
 }
