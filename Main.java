@@ -112,6 +112,7 @@ class Robot extends BaseParticipant implements Runnable, Swimmable {
                     "У участника " + name + " произошёл отказ механизма!"
             );
         }
+        
     }
 }
 
